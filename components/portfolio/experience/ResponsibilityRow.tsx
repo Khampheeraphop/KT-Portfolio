@@ -57,8 +57,10 @@ export function ResponsibilityRow({
                 key={id}
                 href={routes.project(id)}
                 variant="body2"
+                color="primary"
+                sx={{ fontWeight: 500 }}
               >
-                {getProjectTitle(p, locale)}
+                {getProjectTitle(p, locale)} ↗
               </Link>
             ) : null;
           })}

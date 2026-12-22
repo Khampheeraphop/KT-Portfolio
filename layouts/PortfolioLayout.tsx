@@ -65,8 +65,8 @@ export function PortfolioLayout({ children }: { children: React.ReactNode }) {
           }}
         >
           {[
-            { href: routes.work, label: t.work },
             { href: routes.about, label: t.about },
+            { href: routes.work, label: t.work },
             { href: routes.contact, label: t.contact },
           ].map((item) => (
             <Link
@@ -74,6 +74,7 @@ export function PortfolioLayout({ children }: { children: React.ReactNode }) {
               key={item.href}
               href={item.href}
               variant="body2"
+              sx={{ whiteSpace: "nowrap" }}
             >
               {item.label}
             </Link>
